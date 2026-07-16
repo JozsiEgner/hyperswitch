@@ -1,5 +1,7 @@
 #![forbid(unsafe_code)]
 
+pub mod hyperswitch_adapter;
+
 use std::{cmp::Ordering, collections::BTreeMap};
 
 pub const ROUTING_APPROACH: &str = "ezo_deterministic_v1";
